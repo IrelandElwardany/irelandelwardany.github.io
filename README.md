@@ -30,6 +30,6 @@ Welcome to **Snip & Shape: Paper Pals**, a playful 2D physics puzzle and arcade 
 ## 📩 Support & Contact
 
 Have feedback, questions, or need help? Reach out to us at:  
-**Email:** your-email@example.com
+**Email:** Ireland.Elwardany@gmail.com
 
 *© 2026 Snip & Shape: Paper Pals. All rights reserved.*
