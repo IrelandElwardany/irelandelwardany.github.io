@@ -1,0 +1,6 @@
+(()=>{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -20% 0px'});
+document.querySelectorAll('.rv').forEach(n=>{if(!n.closest('.shots'))io.observe(n)});
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.querySelectorAll('.rv').forEach(r=>r.classList.add('in'));so.unobserve(x.target)}}),{rootMargin:'0px 0px -20% 0px'});document.querySelectorAll('.shots').forEach(n=>so.observe(n));
+const lp=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting?x.target.play().catch(()=>{}):x.target.pause()),{threshold:.4});document.querySelectorAll('[data-lp]').forEach(v=>lp.observe(v));
+const hero=document.querySelector('.hero')||document.querySelector('main>*'),end=document.getElementById('end'),dock=document.querySelector('.dock');
+const t=()=>{const on=hero.getBoundingClientRect().bottom<60&&end.getBoundingClientRect().top>innerHeight*.8;dock.classList.toggle('on',on);document.querySelector('.dnav')?.classList.toggle('on',on)};addEventListener('scroll',t,{passive:true});t()})()

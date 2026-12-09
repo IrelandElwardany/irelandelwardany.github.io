@@ -1,0 +1,3 @@
+(()=>{const D=b=>{const s=b.querySelector('.pa-yarn');if(!s)return;const pts=[...b.querySelectorAll('.pa-it')].map(it=>{const f=it.querySelector('.pa-ph');return [it.offsetLeft+f.offsetLeft+f.offsetWidth/2,it.offsetTop+f.offsetTop-2]});
+if(pts.length<2)return;s.setAttribute('viewBox',`0 0 ${b.clientWidth} ${b.clientHeight}`);let d=`M${pts[0][0]} ${pts[0][1]}`;for(let i=1;i<pts.length;i++){const a=pts[i-1],c=pts[i];d+=` Q${(a[0]+c[0])/2} ${(a[1]+c[1])/2+Math.min(120,Math.abs(c[1]-a[1])*.25)} ${c[0]} ${c[1]}`}s.querySelector('path').setAttribute('d',d)};
+document.querySelectorAll('.pa-board').forEach(b=>{const f=()=>D(b);f();new ResizeObserver(f).observe(b);b.querySelectorAll('img,video').forEach(m=>m.addEventListener('load',f))})})()
